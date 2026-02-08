@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Influencer Creation Prompt Pack - SSK Decode</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-glow"></div>
+
+    <header class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <span class="subtitle">SSK Decode Presents</span>
+                <h1>AI Influencer Creation <span class="gradient-text">Prompt Pack</span></h1>
+                <p class="tagline">Optimize your digital identity with professional AI workflows.</p>
+                <div class="cta-group">
+                    <a href="#prompts" class="btn primary">Get Prompts</a>
+                    <a href="#tools" class="btn secondary">View Tools</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Important Warning Section -->
+        <section class="warning-section glass-card">
+            <h2><i class="fas fa-exclamation-circle"></i> Before You Start</h2>
+            <p><strong>AI is a generative system.</strong> Every generation may look slightly different.</p>
+            <ul>
+                <li>First result may not be perfect.</li>
+                <li>Best results come after <strong>3–10 regenerations</strong>.</li>
+                <li>This is normal behavior.</li>
+            </ul>
+        </section>
+
+        <!-- Tool Stack Section -->
+        <section id="tools" class="tools-section">
+            <h2 class="section-title">Tool Stack (100% Free)</h2>
+            <div class="tools-grid">
+                <div class="tool-card glass-card">
+                    <div class="icon"><i class="fas fa-image"></i></div>
+                    <h3>Image Generation</h3>
+                    <p>Google Whisk & Nano Banana Pro</p>
+                    <div class="links">
+                        <a href="https://labs.google/fx/tools/whisk" target="_blank">Google Whisk <i class="fas fa-external-link-alt"></i></a>
+                        <a href="https://labs.google/flow/about" target="_blank">Nano Banana Pro <i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+                <div class="tool-card glass-card">
+                    <div class="icon"><i class="fas fa-video"></i></div>
+                    <h3>Video Motion / Face Swap</h3>
+                    <p>Wan 2.6 via wan.video</p>
+                    <div class="links">
+                         <a href="https://wan.video/" target="_blank">Wan 2.6 <i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+                <div class="tool-card glass-card">
+                    <div class="icon"><i class="fas fa-microphone-lines"></i></div>
+                    <h3>AI Voice Generation</h3>
+                    <p>Google AI Studio – Gemini 2.5</p>
+                    <div class="links">
+                        <a href="https://aistudio.google.com/" target="_blank">Google AI Studio <i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+                 <div class="tool-card glass-card">
+                    <div class="icon"><i class="fas fa-user-circle"></i></div>
+                    <h3>Talking AI Avatar</h3>
+                    <p>Akool Ai</p>
+                    <div class="links">
+                        <a href="https://akool.com" target="_blank">Akool Ai <i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Prompts Section -->
+        <section id="prompts" class="prompts-section">
+            <h2 class="section-title">The Master Prompts</h2>
+            
+            <!-- Prompt 1 -->
+            <div class="prompt-box glass-card">
+                <div class="prompt-header">
+                    <h3>Prompt 1 – Base Image</h3>
+                    <button class="copy-btn" onclick="copyToClipboard('prompt1')"><i class="fas fa-copy"></i> Copy</button>
+                </div>
+                <div class="code-block" id="prompt1">Ultra-realistic hyper-realistic portrait of a 21-year-old South Indian woman, lifestyle and fashion influencer, standing and facing directly toward the camera. Her face, eyes, shoulders, and upper body are fully aligned toward the camera, creating a straight-on, front-facing composition with confident eye contact. She has a fair South Indian skin tone with a natural healthy glow, realistic skin texture with subtle pores, soft highlights, and natural imperfections. Her face is naturally beautiful and symmetrical, with expressive eyes looking directly into the camera, well-shaped eyebrows, and a soft, confident, friendly smile. She wears minimal, natural makeup (light foundation, nude lips, soft blush, no heavy contouring). Her hairstyle is neat and realistic with a clean South Indian hairline and natural volume. Her body posture is relaxed, elegant, and natural, shoulders open, stance balanced, giving a calm lifestyle-influencer presence. Captured in DSLR camera style, mid-close portrait framing, straight-on angle. Shallow depth of field with realistic background blur (natural bokeh). Lighting is soft natural sunlight, evenly illuminating the face and body from the front with gentle shadows. Background is a clean, minimal aesthetic lifestyle setting with neutral tones, softly blurred and non-distracting. Ultra-realistic, cinematic, photorealistic — NOT animated, NOT cartoon, NOT CGI. This character’s face structure, skin tone, expression style, and camera-facing alignment must remain consistent as a permanent AI influencer identity.</div>
+                <div class="usage-tip">
+                    <p><strong><i class="fas fa-lightbulb"></i> Tip:</strong> If the first image is not perfect, regenerate. Use the same prompt to maintain consistency. Save your best result as the Base Image.</p>
+                </div>
+            </div>
+
+            <!-- Prompt 2 -->
+            <div class="prompt-box glass-card">
+                <div class="prompt-header">
+                    <h3>Prompt 2 – Advanced Cinematic (JSON)</h3>
+                    <button class="copy-btn" onclick="copyToClipboard('prompt2')"><i class="fas fa-copy"></i> Copy</button>
+                </div>
+                <pre class="code-block json-code" id="prompt2">{
+  "image_generation_prompt": {
+    "subject": {
+      "description": "Close-up portrait of a breathtakingly beautiful 20-year-old South Indian woman with a fair, radiant skin tone.",
+      "features": "Deep almond-shaped eyes with subtle kohl, well-defined eyebrows, high cheekbones, and soft modern matte lipstick. Genuine skin texture with visible pores and fine peach fuzz for hyper-realism.",
+      "styling": "Modern minimalist aesthetic. Wearing a contemporary designer silk-blend sleeveless top and small elegant diamond studs. Hair styled in effortless loose waves."
+    },
+    "composition": {
+      "shot_type": "Macro face close-up, eye-level angle",
+      "gaze": "Direct eye contact with the camera, confident and engaging expression"
+    },
+    "technical_specs": {
+      "camera": "Shot on Sony A7R IV, 85mm f/1.8 lens",
+      "lighting": "Soft cinematic butterfly lighting, natural window light catchlights in the eyes, subtle rim lighting to separate from the background",
+      "render_quality": "8k resolution, photorealistic, high dynamic range (HDR)"
+    },
+    "environment": {
+      "background": "Softly blurred modern high-end interior with warm neutral tones"
+    },
+    "negative_prompt": "cartoon, illustration, CGI, plastic skin, heavy makeup, blurry, low resolution"
+  }
+}</pre>
+            </div>
+        </section>
+
+        <!-- Workflows Section -->
+        <section class="workflows-section">
+            <div class="workflow-card glass-card">
+                <h3><i class="fas fa-volume-up"></i> Realistic AI Voice Creation</h3>
+                <ol class="steps">
+                    <li>Open <strong>Google AI Studio</strong>.</li>
+                    <li>Select <strong>Text-to-Speech</strong>.</li>
+                    <li>Choose <strong>Female voice</strong>.</li>
+                    <li>Paste your script (use punctuation for pauses).</li>
+                    <li>Give tone instructions.</li>
+                    <li>Generate & download audio.</li>
+                </ol>
+            </div>
+
+            <div class="workflow-card glass-card">
+                <h3><i class="fas fa-user-astronaut"></i> Talking AI Avatar</h3>
+                <ol class="steps">
+                    <li>Go to <strong>Akool Ai</strong>.</li>
+                    <li>Upload your AI Influencer Image.</li>
+                    <li>Upload Generated Audio.</li>
+                    <li>Give prompt instructions.</li>
+                    <li>Generate Video.</li>
+                </ol>
+                <p class="note"><strong>Note:</strong> Free versions may include watermarks. Crop or use free online watermark removers.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="glass-footer">
+        <div class="container footer-content">
+            <div class="disclaimer">
+                <h4>Disclaimer</h4>
+                <p>This document is for educational purposes. AI outputs may vary depending on prompt usage, tool updates, and generation attempts.</p>
+            </div>
+            <div class="contact">
+                <h4>Paid Supports</h4>
+                <p>One-on-one Content creation guidance: <a href="mailto:ssk.creativelab@gmail.com">ssk.creativelab@gmail.com</a></p>
+            </div>
+            <div class="credits">
+                <p>&copy; 2026 SSK Decode. Join our Telegram for updates.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
