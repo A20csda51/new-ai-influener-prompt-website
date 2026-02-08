@@ -27,7 +27,7 @@ body {
     width: 100%;
     height: 100%;
     z-index: -1;
-    background: 
+    background:
         radial-gradient(circle at 20% 30%, rgba(123, 44, 191, 0.15) 0%, transparent 50%),
         radial-gradient(circle at 80% 70%, rgba(247, 37, 133, 0.15) 0%, transparent 50%);
     filter: blur(80px);
@@ -40,7 +40,9 @@ body {
 }
 
 /* Typography */
-h1, h2, h3 {
+h1,
+h2,
+h3 {
     margin-top: 0;
     color: #fff;
     font-weight: 700;
@@ -78,7 +80,8 @@ h1, h2, h3 {
     justify-content: center;
     text-align: center;
     position: relative;
-    padding-top: 4rem; /* Offset for fixed header if added later */
+    padding-top: 4rem;
+    /* Offset for fixed header if added later */
 }
 
 .subtitle {
@@ -115,14 +118,23 @@ h1, h2, h3 {
     animation: fadeInUp 0.8s ease-out 0.6s backwards;
 }
 
+/* Improved Button Styles */
 .btn {
-    padding: 1rem 2rem;
-    border-radius: 50px;
+    padding: 0.85rem 1.8rem;
+    border-radius: 30px;
+    /* Modern rounded */
     text-decoration: none;
-    font-weight: 600;
+    font-weight: 500;
+    /* Medium weight */
+    font-family: 'Outfit', sans-serif;
+    letter-spacing: 0.5px;
+    /* Slight letter spacing */
     transition: all 0.3s ease;
-    text-transform: uppercase;
-    letter-spacing: 1px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    font-size: 1rem;
 }
 
 .btn.primary {
@@ -134,12 +146,13 @@ h1, h2, h3 {
 .btn.primary:hover {
     background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
     box-shadow: 0 6px 20px rgba(247, 37, 133, 0.6);
-    transform: translateY(-2px);
+    transform: scale(1.02);
+    /* Scale effect */
 }
 
 .btn.secondary {
     background: transparent;
-    border: 2px solid var(--glass-border);
+    border: 1px solid var(--glass-border);
     color: white;
 }
 
@@ -154,11 +167,13 @@ h1, h2, h3 {
     list-style: none;
     padding: 0;
 }
+
 .warning-section li {
     margin-bottom: 0.5rem;
     position: relative;
     padding-left: 1.5rem;
 }
+
 .warning-section li::before {
     content: "•";
     color: var(--secondary-color);
@@ -170,7 +185,7 @@ h1, h2, h3 {
 /* Tools Grid */
 .tools-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 1.5rem;
     margin-top: 2rem;
 }
@@ -178,6 +193,9 @@ h1, h2, h3 {
 .tool-card {
     text-align: center;
     padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 }
 
 .tool-card .icon {
@@ -186,8 +204,20 @@ h1, h2, h3 {
     color: var(--accent-color);
 }
 
+.tool-desc {
+    font-size: 0.95rem;
+    color: #bbb;
+    margin-bottom: 0.5rem;
+}
+
+.tool-names {
+    font-weight: 600;
+    color: white;
+    margin-bottom: 1rem;
+}
+
 .tool-card .links {
-    margin-top: 1rem;
+    margin-top: auto;
     display: flex;
     flex-direction: column;
     gap: 0.5rem;
@@ -209,6 +239,7 @@ h1, h2, h3 {
 /* Prompts Section */
 .prompt-box {
     position: relative;
+    margin-bottom: 2rem;
 }
 
 .prompt-header {
@@ -246,21 +277,47 @@ h1, h2, h3 {
     color: #ddd;
     line-height: 1.6;
     overflow-x: auto;
-    white-space: pre-wrap; /* For text */
+    white-space: pre-wrap;
+    /* For text */
 }
 
 .code-block.json-code {
-    white-space: pre; /* For JSON formatting */
+    white-space: pre;
+    /* For JSON formatting */
+}
+
+/* Instruction Box */
+.instruction-box ol {
+    margin: 0;
+    padding-left: 1.5rem;
+    color: #ddd;
+}
+
+.instruction-box li {
+    margin-bottom: 0.5rem;
+}
+
+.highlight-box {
+    border-left: 3px solid var(--primary-color);
+    background: rgba(123, 44, 191, 0.1);
+}
+
+/* Tip Box */
+.tip-box {
+    border-left: 3px solid var(--secondary-color);
+    background: rgba(247, 37, 133, 0.1);
+    padding: 1.5rem;
+    margin-top: -1rem;
+    /* Pull up closer to previous section */
+}
+
+.tip-box p {
+    margin: 0;
 }
 
 .usage-tip {
-    margin-top: 1rem;
-    font-size: 0.9rem;
-    color: rgba(255, 255, 255, 0.7);
-    background: rgba(76, 201, 240, 0.1);
-    padding: 0.8rem;
-    border-radius: 8px;
-    border-left: 3px solid var(--accent-color);
+    /* Deprecated but kept for compatibility */
+    display: none;
 }
 
 /* Workflow Steps */
@@ -301,37 +358,99 @@ h1, h2, h3 {
     border: 1px solid var(--glass-border);
 }
 
+/* CTAs */
+.cta-section {
+    text-align: center;
+    margin: 4rem 0;
+}
+
+.youtube-btn {
+    background: rgba(255, 0, 0, 0.1);
+    border: 1px solid rgba(255, 0, 0, 0.3);
+    color: #fff;
+    font-size: 1.1rem;
+    padding: 1rem 2.5rem;
+}
+
+.youtube-btn:hover {
+    background: rgba(255, 0, 0, 0.2);
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.3);
+    transform: scale(1.05);
+    border-color: #ff0000;
+}
+
+.guidance-section {
+    text-align: center;
+    max-width: 600px;
+    /* Minimal width */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.contact-btn {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid var(--glass-border);
+    color: #fff;
+    margin-top: 1rem;
+}
+
+.contact-btn:hover {
+    background: rgba(255, 255, 255, 0.15);
+    border-color: #e0e0e0;
+}
+
 /* Footer */
 .glass-footer {
     border-top: 1px solid var(--glass-border);
     padding: 3rem 0;
-    background: rgba(0, 0, 0, 0.2);
+    background: rgba(0, 0, 0, 0.3);
     margin-top: 4rem;
 }
 
 .footer-content {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
     gap: 2rem;
+}
+
+.brand p {
+    margin: 0;
+    font-weight: 500;
+}
+
+.footer-sub {
     font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.6);
 }
 
-.footer-content h4 {
-    margin-bottom: 1rem;
-    color: var(--secondary-color);
+.footer-links {
+    display: flex;
+    gap: 1.5rem;
 }
 
-.contact a {
-    color: var(--accent-color);
+.footer-link {
+    color: #aaa;
     text-decoration: none;
+    font-size: 0.95rem;
+    transition: color 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
 }
+
+.footer-link:hover {
+    color: var(--accent-color);
+}
+
 
 /* Responsive */
 @media (max-width: 768px) {
     .hero h1 {
         font-size: 2.5rem;
     }
-    
+
     .cta-group {
         flex-direction: column;
     }
@@ -339,15 +458,34 @@ h1, h2, h3 {
     .tools-grid {
         grid-template-columns: 1fr;
     }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
 }
 
 /* Animations */
 @keyframes fadeInDown {
-    from { opacity: 0; transform: translateY(-20px); }
-    to { opacity: 1; transform: translateY(0); }
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 @keyframes fadeInUp {
-    from { opacity: 0; transform: translateY(20px); }
-    to { opacity: 1; transform: translateY(0); }
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
